@@ -1,0 +1,53 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <h2 class="text-center mb-4">Оформление каюты</h2>
+        
+        <table class="table table-bordered text-center">
+            <thead class="table-dark">
+                <tr>
+                    <th>Цвет стен</th>
+                    <th>Эмблема</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        {% if sex == 'male' %}
+                            <div style="width: 150px; height: 150px; background-color: #1E90FF; margin: 0 auto;"></div>
+                            <strong>Синий</strong>
+                        {% else %}
+                            <div style="width: 150px; height: 150px; background-color: #FF69B4; margin: 0 auto;"></div>
+                            <strong>Розовый</strong>
+                        {% endif %}
+                    </td>
+                    <td>
+                        {% if age < 21 %}
+                            <div style="width: 150px; height: 150px; background-color: #FFD700; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto;">
+                                <span style="font-weight: bold; color: #000;">😊</span>
+                            </div>
+                            <strong>Для молодых</strong>
+                        {% else %}
+                            <div style="width: 150px; height: 150px; background-color: #800080; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto;">
+                                <span style="font-weight: bold; color: #FFF;">👑</span>
+                            </div>
+                            <strong>Для взрослых</strong>
+                        {% endif %}
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="mt-4">
+            <h5>Информация:</h5>
+            <ul>
+                <li>Пол: {{ 'Мужской' if sex == 'male' else 'Женский' }}</li>
+                <li>Возраст: {{ age }} лет</li>
+                <li>Категория: {{ 'Молодой' if age < 21 else 'Взрослый' }}</li>
+            </ul>
+        </div>
+    </div>
+</div>
+{% endblock %}

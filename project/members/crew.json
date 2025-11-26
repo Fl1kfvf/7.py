@@ -1,0 +1,62 @@
+[
+    {
+        "name": "Иван",
+        "surname": "Петров",
+        "photo": "members_photo/ivan_petrov.jpg",
+        "professions": ["Пилот", "Инженер"]
+    },
+    {
+        "name": "Мария",
+        "surname": "Сидорова",
+        "photo": "members_photo/maria_sidorova.jpg",
+        "professions": ["Врач"]
+    },
+    {
+        "name": "Алексей",
+        "surname": "Козлов",
+        "photo": "members_photo/aleksey_kozlov.jpg",
+        "professions": ["Инженер"]
+    },
+    {
+        "name": "Елена",
+        "surname": "Новикова",
+        "photo": "members_photo/elena_novikova.jpg",
+        "professions": ["Климатолог", "Метеоролог"]
+    },
+    {
+        "name": "Дмитрий",
+        "surname": "Васильев",
+        "photo": "members_photo/dmitry_vasilyev.jpg",
+        "professions": ["Строитель"]
+    },
+    {
+        "name": "Ольга",
+        "surname": "Морозова",
+        "photo": "members_photo/olga_morozova.jpg",
+        "professions": ["Врач"]
+    },
+    {
+        "name": "Сергей",
+        "surname": "Федоров",
+        "photo": "members_photo/sergey_fedorov.jpg",
+        "professions": ["Штурман", "Пилот дронов"]
+    },
+    {
+        "name": "Анна",
+        "surname": "Павлова",
+        "photo": "members_photo/anna_pavlova.jpg",
+        "professions": ["Врач"]
+    },
+    {
+        "name": "Михаил",
+        "surname": "Орлов",
+        "photo": "members_photo/mikhail_orlov.jpg",
+        "professions": ["Инженер"]
+    },
+    {
+        "name": "Наталья",
+        "surname": "Волкова",
+        "photo": "members_photo/natalya_volkova.jpg",
+        "professions": ["Оператор марсохода"]
+    }
+]

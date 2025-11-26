@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% import "bootstrap/wtf.html" as wtf %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <h2 class="text-center mb-4">Запись добровольцем</h2>
+        
+        <form method="POST" enctype="multipart/form-data">
+            {{ form.hidden_tag() }}
+            
+            <div class="row">
+                <div class="col-md-6">
+                    {{ wtf.form_field(form.surname, class='form-control') }}
+                </div>
+                <div class="col-md-6">
+                    {{ wtf.form_field(form.name, class='form-control') }}
+                </div>
+            </div>
+            
+            {{ wtf.form_field(form.email, class='form-control') }}
+            {{ wtf.form_field(form.education, class='form-select') }}
+            {{ wtf.form_field(form.profession, class='form-select') }}
+            
+            <div class="mb-3">
+                {{ form.gender.label(class='form-label') }}
+                {% for subfield in form.gender %}
+                <div class="form-check">
+                    {{ subfield(class='form-check-input') }}
+                    {{ subfield.label(class='form-check-label') }}
+                </div>
+                {% endfor %}
+            </div>
+            
+            {{ wtf.form_field(form.motivation, class='form-control', rows=4) }}
+            {{ wtf.form_field(form.stay_on_mars, class='form-check-input') }}
+            {{ wtf.form_field(form.photo, class='form-control') }}
+            
+            <button type="submit" class="btn btn-primary mt-3">Отправить</button>
+        </form>
+    </div>
+</div>
+{% endblock %}

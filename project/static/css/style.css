@@ -1,0 +1,28 @@
+h4 {
+    color: #6c757d;
+    padding-left: 20px;
+    border-left: 3px solid #d9534f;
+    margin-bottom: 20px;
+}
+
+body {
+    background-color: #f8f9fa;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.card {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary {
+    background-color: #d9534f;
+    border-color: #d9534f;
+}
+
+.btn-primary:hover {
+    background-color: #c9302c;
+    border-color: #c9302c;
+}

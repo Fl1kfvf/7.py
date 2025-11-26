@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <h2 class="text-center mb-4">Список профессий</h2>
+        
+        {% if list_type == 'ol' %}
+            <ol class="list-group list-group-numbered">
+                {% for prof in professions %}
+                <li class="list-group-item">{{ prof }}</li>
+                {% endfor %}
+            </ol>
+        {% elif list_type == 'ul' %}
+            <ul class="list-group">
+                {% for prof in professions %}
+                <li class="list-group-item">{{ prof }}</li>
+                {% endfor %}
+            </ul>
+        {% else %}
+            <div class="alert alert-danger" role="alert">
+                Неверный параметр списка. Используйте 'ol' или 'ul'.
+            </div>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}

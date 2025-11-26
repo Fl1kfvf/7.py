@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8 text-center">
+        <h2>{{ member.name }} {{ member.surname }}</h2>
+        
+        {% if member.photo %}
+        <img src="{{ url_for('static', filename=member.photo) }}"
+             alt="{{ member.name }} {{ member.surname }}"
+             class="img-fluid rounded mb-3" style="max-height: 400px;">
+        {% else %}
+        <div class="bg-light rounded mb-3 d-flex align-items-center justify-content-center"
+             style="height: 400px;">
+            <span class="text-muted">Фото отсутствует</span>
+        </div>
+        {% endif %}
+        
+        <h4>Специальности:</h4>
+        <p class="fs-5">
+            {% for prof in member.professions|sort %}
+                {{ prof }}{% if not loop.last %}, {% endif %}
+            {% endfor %}
+        </p>
+    </div>
+</div>
+{% endblock %}
